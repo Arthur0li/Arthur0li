@@ -13,8 +13,7 @@
     <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Arthur0li&cache_seconds=7200&layout=compact&theme=merko&border_radius=10"
          alt="Arthur0li's GitHub Stats" width="48%" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=Arthur0li&theme=merko&hide_border=true&cache_seconds=86400"
-       alt="Arthur0li's GitHub Streak" width="48%" />
+
 </p>
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Arthur0li">
