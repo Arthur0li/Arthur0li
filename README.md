@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats
 <p align="center">
   <a href="https://github.com/Arthur0li">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Arthur0li&cache_seconds=7200&layout=compact&theme=merko&border_radius=10"
+    <img src="https://github-stats-extended.vercel.app/api?username=Arthur0li&cache_seconds=7200&layout=compact&theme=merko&border_radius=10"
          alt="Arthur0li's GitHub Stats" width="48%" />
   </a>
 
@@ -28,7 +28,8 @@
 
 <p align="center">
   <a href="https://github.com/Arthur0li">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Arthur0li&langs_count=8&layout=compact&theme=merko&border_radius=10" alt="Top Languages" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Arthur0li&langs_count=8&layout=compact&theme=merko&border_radius=10"
+         alt="Top Languages" />
   </a>
 </p>
 
